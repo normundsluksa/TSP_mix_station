@@ -1,0 +1,48 @@
+{
+  "id": "Song2",
+  "title": "Tu manī ugunis dedz",
+  "artist": "Local Track",
+  "backgroundImage": "/Wav/Song2/ugunis.png",
+  "tracks": {
+    "Bass": {
+      "Original": {
+        "file": "Bass_Original.wav",
+        "label": "Original"
+      },
+      "S1": {
+        "file": "Bass_S1.wav",
+        "label": "EDM"
+      }
+    },
+    "Drums": {
+      "Original": {
+        "file": "Drums_Original.wav",
+        "label": "Original"
+      },
+      "S1": {
+        "file": "Drums_S1.wav",
+        "label": "EDM"
+      }
+    },
+    "Guitar": {
+      "Original": {
+        "file": "Guitar_Original.wav",
+        "label": "Original"
+      },
+      "S1": {
+        "file": "Guitar_S1.wav",
+        "label": "EDM"
+      }
+    },
+    "Vocals": {
+      "Original": {
+        "file": "Vocals_Original.wav",
+        "label": "Original"
+      },
+      "S1": {
+        "file": "Vocals_S1.wav",
+        "label": "EDM"
+      }
+    }
+  }
+}

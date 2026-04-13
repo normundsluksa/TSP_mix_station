@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# assets
+!public/Wav/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

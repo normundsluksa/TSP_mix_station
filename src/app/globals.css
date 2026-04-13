@@ -1,26 +1,45 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background-blue: #8ca8b9;
+  --primary-rose: #dab9a9;
+  --accent-navy: #2c3d5b;
+  --foreground: var(--accent-navy);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-bg-blue: var(--background-blue);
+  --color-rose: var(--primary-rose);
+  --color-navy: var(--accent-navy);
+  --font-sans: var(--font-montserrat), ui-sans-serif, system-ui;
+  --font-serif: var(--font-playfair), ui-serif, Georgia;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--background-blue);
+  color: var(--accent-navy);
+  font-family: var(--font-montserrat), Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+  border-radius: 0 !important; /* Force sharp corners everywhere */
+}
+
+/* Custom scrollbar for horizontal mixer */
+::-webkit-scrollbar {
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(44, 61, 91, 0.05);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent-navy);
+}
+
+.font-poetic {
+  font-family: var(--font-playfair);
 }
